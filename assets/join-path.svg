@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="402" viewBox="0 0 760 402" role="img" aria-labelledby="title desc">
+  <title id="title">From a Turkish question to a distinct order count</title>
+  <desc id="desc">The parser selects orders and book categories. Breadth-first search connects orders to books through items. Fiction has three line items but two distinct orders.</desc>
+  <rect width="760" height="402" rx="16" fill="#102722"/>
+  <g font-family="system-ui, sans-serif" fill="#f5faf6">
+    <text x="32" y="48" font-size="28" font-weight="600">Kategori bazında kaç sipariş var?</text>
+    <path d="M32 72H728M32 286H728" stroke="#416358"/>
+    <g stroke="#9de0b8" fill="none" stroke-width="2">
+      <path d="M48 127V158M48 195V226"/>
+      <circle cx="48" cy="110" r="17"/>
+      <circle cx="48" cy="178" r="17"/>
+      <circle cx="48" cy="246" r="17"/>
+    </g>
+    <g fill="#9de0b8" font-size="19" text-anchor="middle">
+      <text x="48" y="117">1</text><text x="48" y="185">2</text><text x="48" y="253">3</text>
+    </g>
+    <g font-size="21" font-weight="600">
+      <text x="84" y="117">Parse the question</text>
+      <text x="84" y="185">Find joins with BFS</text>
+      <text x="84" y="253">Count distinct orders</text>
+    </g>
+    <g fill="#c7dad0" font-size="21">
+      <text x="336" y="117">Count orders by book category</text>
+      <text x="336" y="185">orders → items → books</text>
+      <text x="336" y="253">Fiction: 101, 101, 102 → 101, 102</text>
+    </g>
+    <text x="32" y="329" font-size="19" fill="#c7dad0">Counting joined rows</text>
+    <text x="400" y="329" font-size="19" fill="#c7dad0">Counting unique order IDs</text>
+    <g font-size="28" font-weight="600">
+      <text x="32" y="369">3 line items</text>
+      <text x="400" y="369" fill="#9de0b8">2 Fiction orders</text>
+    </g>
+  </g>
+</svg>
